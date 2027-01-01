@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./assets/style.css">
+        </head>
+    <body>
+        <header class="topbar">
+        <div class="container topbar-inner">
+        <a class="brand" href="./posts.html">منصّة المنشورات</a>
+            <nav class="nav-actions">
+        <a class="btn btn-ghost" href="./posts.html">العودة للمنشورات</a>
+        </nav>
+    </div>
+    </header>
+    <main class="container page-main">
+    <div class="add-post-grid">
+            <section class="card form-card">
+    <form id="addPostForm" novalidate>
+        <div class="form-group">
+        <label for="postTitle">عنوان المنشور</label>
+        <input
+            type="text"
+                id="postTitle"
+            name="title"
+            placeholder="مثال: تجربة جديدة مع REST API"
+            required
+        />
+        </div>
+        <div class="form-group">
+        <label for="authorSelect">الكاتب (User ID)</label>
+        <select id="authorSelect" name="userId" required>
+            <option value="">جاري تحميل المستخدمين...</option>
+        </select>
+        </div>
+        <div class="form-group">
+        <label for="postBody">نص المنشور</label>
+        <textarea
+            id="postBody"
+            name="body"
+            rows="6"
+            maxlength="600"
+            placeholder="اكتب تفاصيل المنشور هنا..."
+            required
+        ></textarea>
+        <div class="field-meta">
+            <span id="formStatus" class="status-msg" aria-live="polite"></span>
+            <span id="charCounter" class="char-counter">0 / 600</span>
+        </div>
+        </div>
+        <div class="form-actions">
+        <button type="submit" id="submitBtn" class="btn btn-primary">
+        نشر المنشور
+        </button>
+        <a class="btn btn-ghost" href="./posts.html">إلغاء</a>
+        </div>
+    </form>
+        </section>
+    <aside class="card preview-card">
+    <div class="preview-badge">معاينة حية (Live Preview)</div>
+    <article class="preview-post">
+            <div class="preview-author-row">
+        <img
+            id="previewAvatar"
+            src="https://dummyjson.com/icon/emilys/128"
+            alt="صورة الكاتب"
+            class="avatar"
+        />
+        <div>
+            <div id="previewAuthor" class="preview-author">اختر كاتباً</div>
+            <div id="previewUserId" class="preview-meta">User ID: —</div>
+        </div>
+            </div>
+        <h2 id="previewTitle" class="preview-title">عنوان المنشور سيظهر هنا</h2>
+            <p id="previewBody" class="preview-body">
+        معاينة نص المنشور تتحدث لحظياً أثناء الكتابة...
+        </p>
+    </article>
+    </aside>
+        </div>
+    </main>
+            <script src="./assets/add-post.js"></script>
+</body>
+</html>

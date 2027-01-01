@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Post Details</title>
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1 id="title"></h1>
+
+        <p>Author: <span id="author"></span></p>
+
+        <p id="body"></p>
+
+        <p>Tags: <span id="tags"></span></p>
+
+        <button id="likeBtn">
+            Like  <span id="likes">0</span>
+        </button>
+
+        <hr>
+
+        <button id="editBtn">Edit Post</button>
+        <button id="deleteBtn">Delete Post</button>
+
+        <hr>
+
+        <h2>Comments</h2>
+
+        <div id="comments"></div>
+
+        <input type="text" id="commentInput"
+                placeholder="Write a comment">
+
+        <button id="addCommentBtn">Add Comment</button>
+
+    </div>
+
+    <!-- Delete Confirmation Modal -->
+    <div id="modal" class="modal">
+
+        <div class="modal-content">
+
+            <h3>Delete Post</h3>
+
+            <p>Are you sure you want to delete this post?</p>
+
+            <button id="confirmDelete">Yes, Delete</button>
+
+            <button id="cancelDelete">Cancel</button>
+
+        </div>
+
+    </div>
+
+    <script src="assets/post.js"></script>
+
+</body>
+</html>
